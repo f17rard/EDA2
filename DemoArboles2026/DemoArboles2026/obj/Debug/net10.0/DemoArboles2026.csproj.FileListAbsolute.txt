@@ -1,0 +1,28 @@
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.exe
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.deps.json
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.runtimeconfig.json
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.dll
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.pdb
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.AssemblyInfoInputs.cache
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.AssemblyInfo.cs
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.csproj.CoreCompileInputs.cache
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.dll
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\refint\DemoArboles2026.dll
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.pdb
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.genruntimeconfig.cache
+C:\Users\franz\Documents\Gabo ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\ref\DemoArboles2026.dll
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.exe
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.deps.json
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.runtimeconfig.json
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.dll
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\bin\Debug\net10.0\DemoArboles2026.pdb
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.AssemblyInfoInputs.cache
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.AssemblyInfo.cs
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.csproj.CoreCompileInputs.cache
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.dll
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\refint\DemoArboles2026.dll
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.pdb
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\DemoArboles2026.genruntimeconfig.cache
+C:\Users\franz\Documents\Gabo-ESEN\DemoArboles2026\DemoArboles2026\obj\Debug\net10.0\ref\DemoArboles2026.dll

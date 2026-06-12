@@ -1,0 +1,14 @@
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\bin\Debug\net10.0\DemoPilas2026.exe
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\bin\Debug\net10.0\DemoPilas2026.deps.json
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\bin\Debug\net10.0\DemoPilas2026.runtimeconfig.json
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\bin\Debug\net10.0\DemoPilas2026.dll
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\bin\Debug\net10.0\DemoPilas2026.pdb
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\DemoPilas2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\DemoPilas2026.AssemblyInfoInputs.cache
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\DemoPilas2026.AssemblyInfo.cs
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\DemoPilas2026.csproj.CoreCompileInputs.cache
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\DemoPilas2026.dll
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\refint\DemoPilas2026.dll
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\DemoPilas2026.pdb
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\DemoPilas2026.genruntimeconfig.cache
+C:\Users\franz\Documents\Gabo ESEN\DemoPilas\DemoPilas\obj\Debug\net10.0\ref\DemoPilas2026.dll
